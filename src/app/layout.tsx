@@ -9,6 +9,7 @@ import { FloatingCTA } from "@/components/FloatingCTA";
 import { CacheBuster, CacheClearButton } from "@/components/CacheBuster";
 import { MobileOptimizations } from "@/components/MobileOptimizations";
 import { AuthProvider } from "@/contexts/AuthContext";
+import { Analytics } from "@vercel/analytics/react";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -80,7 +81,7 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: "your-google-verification-code",
+    google: "8WzzcYEY2sJMSKNPqp1zdheet3yC0YjgDdVRg4-9oi4",
   },
 };
 
@@ -183,6 +184,7 @@ export default function RootLayout({
             <Footer />
             <FloatingCTA />
             <CacheClearButton />
+            <Analytics />
           </ThemeProvider>
         </AuthProvider>
       </body>
